@@ -1,0 +1,72 @@
+Вот базовая структура сайта для продажи телефонов Xiaomi, с легкой навигацией, карточками товаров, характеристиками и кнопкой "Купить на OLX":
+
+🛍️ Структура сайта: Xiaomi Store
+🧭 Навигация (верхняя панель)
+- Логотип Xiaomi Store
+- Меню:
+- Главная
+- Все модели
+- Контакты
+- Поиск 🔍
+
+📱 Главная страница — Список телефонов
+Каждый телефон представлен в виде карточки:
+<div class="product-card">
+  <img src="xiaomi-phone.jpg" alt="Xiaomi Redmi Note 12">
+  <h2>Xiaomi Redmi Note 12</h2>
+  <p class="price">₴7,999</p>
+  <a href="/product/redmi-note-12" class="details-button">Подробнее</a>
+</div>
+
+
+
+📄 Страница товара — Подробнее
+<div class="product-details">
+  <img src="xiaomi-phone.jpg" alt="Xiaomi Redmi Note 12">
+  <h1>Xiaomi Redmi Note 12</h1>
+  <p class="price">₴7,999</p>
+
+  <div class="specs">
+    <h3>Характеристики:</h3>
+    <ul>
+      <li>Экран: 6.67" AMOLED, 120 Гц</li>
+      <li>Процессор: Snapdragon 685</li>
+      <li>Память: 6/128 ГБ</li>
+      <li>Камера: 50 МП + 8 МП + 2 МП</li>
+      <li>Батарея: 5000 мАч, 33W</li>
+    </ul>
+  </div>
+
+  <a href="https://www.olx.ua/d/obyavlenie/xiaomi-redmi-note-12-IDxxxxxx/" target="_blank" class="buy-button">Купить на OLX</a>
+</div>
+
+
+
+🎨 Стили (CSS)
+.product-card, .product-details {
+  border: 1px solid #ddd;
+  padding: 16px;
+  margin: 16px;
+  border-radius: 8px;
+  text-align: center;
+
+    
+
+.product-card img, .product-details img {
+  max-width: 100%;
+  height: auto;
+
+
+.price {
+  font-size: 1.2em;
+  color: #f60;
+
+.details-button, .buy-button {
+  display: inline-block;
+  margin-top: 12px;
+  padding: 10px 20px;
+  background-color: #ff6600;
+  color: white;
+  text-decoration: none;
+  border-radius: 4px;
+
